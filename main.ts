@@ -1,4 +1,5 @@
 // Shower Curtain Wrestling
+// "Attacked" is doing the heavy lifting: it makes the curtain the aggressor, so losing to "a piece of plastic" reads as a real defeat, not a slip.
 // Entry for the make.fun bounty "The Funniest One-Line Excuse for Being
 // Late" (u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010).
 //
@@ -11,6 +12,7 @@
 // The line is 105 characters, inside the bounty's 120-character cap.
 // The program writes exactly this line to /output/entry.txt
 // (or $MAKEFUN_OUTPUT_DIR/entry.txt), UTF-8, no trailing newline.
+// The curtain had home advantage: it was already wet, slippery, and knew every corner of the tub.
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
